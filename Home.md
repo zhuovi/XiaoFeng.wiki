@@ -1,1 +1,111 @@
-Welcome to the XiaoFeng wiki!
+# XiaoFeng
+
+![fayelf](https://user-images.githubusercontent.com/16105174/197918392-29d40971-a8a2-4be4-ac17-323f1d0bed82.png)
+
+![GitHub top language](https://img.shields.io/github/languages/top/zhuovi/xiaofeng?logo=github)
+![GitHub License](https://img.shields.io/github/license/zhuovi/xiaofeng?logo=github)
+![Nuget Downloads](https://img.shields.io/nuget/dt/xiaofeng?logo=nuget)
+![Nuget](https://img.shields.io/nuget/v/xiaofeng?logo=nuget)
+![Nuget (with prereleases)](https://img.shields.io/nuget/vpre/xiaofeng?label=dev%20nuget&logo=nuget)
+
+Nuget：XiaoFeng
+
+| QQ群号 | QQ群 | 公众号 |
+| :----:| :----: | :----: |
+| 748408911  | ![QQ 群](https://user-images.githubusercontent.com/16105174/198058269-0ea5928c-a2fc-4049-86da-cca2249229ae.png) | ![畅聊了个科技](https://user-images.githubusercontent.com/16105174/198059698-adbf29c3-60c2-4c76-b894-21793b40cf34.jpg) |
+
+
+源码： https://github.com/zhuovi/xiaofeng
+
+教程： https://www.yuque.com/fayelf/xiaofeng
+
+其中包含了Redis,Memcached,Socket,Json,Xml,ADO.NET数据库操作兼容以下数据库（SQLSERVER,MYSQL,ORACLE,达梦,SQLITE,ACCESS,OLEDB,ODBC等数十种数据库）,正则表达式,QueryableX(ORM)和EF无缝对接,FTP,网络日志,调度,IO操作,加密算法(AES,DES,DES3,MD5,RSA,RC4,SHA等常用加密算法),超级好用的配置管理器,应用池,类型转换等功能。
+
+
+## XiaoFeng
+
+XiaoFeng generator with [XiaoFeng](https://github.com/zhuovi/XiaoFeng).
+
+## Install
+
+.NET CLI
+
+```
+$ dotnet add package XiaoFeng --version 3.4.1
+```
+
+Package Manager
+
+```
+PM> Install-Package XiaoFeng -Version 3.4.1
+```
+
+PackageReference
+
+```
+<PackageReference Include="XiaoFeng" Version="3.4.1" />
+```
+
+Paket CLI
+
+```
+> paket add XiaoFeng --version 3.4.1
+```
+
+Script & Interactive
+
+```
+> #r "nuget: XiaoFeng, 3.4.1"
+```
+
+Cake
+
+```
+// Install XiaoFeng as a Cake Addin
+#addin nuget:?package=XiaoFeng&version=3.4.1
+
+// Install XiaoFeng as a Cake Tool
+#tool nuget:?package=XiaoFeng&version=3.4.1
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
