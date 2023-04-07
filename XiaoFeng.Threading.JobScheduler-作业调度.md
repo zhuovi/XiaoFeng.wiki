@@ -11,10 +11,10 @@
 ```csharp
 var job = new XiaoFeng.Threading.Job
 {
-     Async = true,
-     Name="作业名称",
-      TimerType= XiaoFeng.Threading.TimerType.Once,
-        StartTime= DateTime.Now.AddMinutes(5),
+    Async = true,
+    Name="作业名称",
+    TimerType= XiaoFeng.Threading.TimerType.Once,
+    StartTime= DateTime.Now.AddMinutes(5),
     SuccessCallBack = job =>
     {
         /*到时间执行任务*/
@@ -51,15 +51,16 @@ var job = new XiaoFeng.Threading.Job
     Async = true,
     Name = "作业名称",
     TimerType = XiaoFeng.Threading.TimerType.Day,
-    Time = new XiaoFeng.Threading.Time(2, 0, 0),
+    Times = new List<Times> { new Times(2,0,0),new Times(4,0,0) },
     StartTime = DateTime.Now.AddMinutes(5),
     SuccessCallBack = job =>
     {
         /*到时间执行任务*/
     }
 };
+job.Start();
 ```
-当前作业为，5分钟后运行，然后每天2点执行一次。
+当前作业为，5分钟后运行，然后每天2点,4点各执行一次。
 
 4. 每周几几点执行,每月几号几点执行
 
@@ -69,8 +70,7 @@ var job = new XiaoFeng.Threading.Job
     Async = true,
     Name = "作业名称",
     TimerType = XiaoFeng.Threading.TimerType.Week,
-    DayOrWeekOrHour = new int[] { 1, 4 },
-    Time = new XiaoFeng.Threading.Time(2, 0, 0),
+    Times = new List<Times> { new Times(10,12,13,week:1),new Times(11,12,13,week:1) },
     StartTime = DateTime.Now.AddMinutes(5),
     SuccessCallBack = job =>
     {
@@ -80,4 +80,4 @@ var job = new XiaoFeng.Threading.Job
 job.Start();
 ```
 
-当前作业为，5分钟后运行，然后每周的周一，周四的两点执行一次。
+当前作业为，5分钟后运行，然后每周的周一10点12分13秒和11点12分13秒各执行一次。
