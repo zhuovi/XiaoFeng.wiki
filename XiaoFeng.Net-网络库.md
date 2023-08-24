@@ -1,17 +1,23 @@
+当前命名空间下有 SocketServer,SocketClient,WebSocketServer,WebSocket,NetServer,NetClient等,当前四个库的关系如下:
+
+SocketServer替代NetServer,SocketClient替代NetClient
+
+有新的网络库SocketServer,WebSocketServer 用法和NetServer一样当前网络库支持SSL连接;
+
 ## 服务端实例
 
 ```csharp
 //新建一个服务端,同时支持websocket,socket客户端连接
-var server = new NetServer<ServerSession>(8088)
+var server = new SocketServer(8088)
 {
-    //是否启用ping
-    IsPing = true,
-    //是否启用新行
-    IsNewLine = true,
+    //是否启用pong
+    IsPong = true,
+    //Pong时间
+    PongTime = 30,
     //传输编码
     Encoding = System.Text.Encoding.UTF8,
     //认证 认证不过则直接断开
-    SocketAuth = s =>
+    Authentication = s =>
     {
         //判断 客户端是否符合认证,不符合则直接返回false即可
         return true;
@@ -101,7 +107,7 @@ var clients1 = server.ConnectionSocketList;
 ## 客户端实例
 
 ```csharp
-var client = new XiaoFeng.Net.NetClient<XiaoFeng.Net.ClientSession>("127.0.0.1", 8888);
+var client = new SocketClient("127.0.0.1", 8888);
 client.OnStart += (socket, e) =>
 {
     //启动消息
